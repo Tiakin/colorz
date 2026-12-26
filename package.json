@@ -1,11 +1,7 @@
 {
-  "name": "colorz",
-  "version": "1.0.0",
+  "name": "Colorz",
+  "version": "1.1.0",
   "description": "Dynamic color theme for Orpheus - Background adapts to album artwork",
   "author": "roseratugo",
-  "license": "MIT",
-  "orpheus": {
-    "displayName": "Colorz",
-    "author": "roseratugo"
-  }
+  "license": "MIT"
 }

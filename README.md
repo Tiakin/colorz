@@ -11,13 +11,6 @@ Background color automatically adapts to the album artwork using color extractio
 - Auto text color (light/dark) based on background luminance
 - Smooth transitions
 
-## Installation
-
-```bash
-orpheus add @roseratugo/colorz
-orpheus use @roseratugo/colorz
-```
-
 ## License
 
 MIT
