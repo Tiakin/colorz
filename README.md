@@ -1,6 +1,6 @@
 # Colorz
 
-Dynamic color theme for [Orpheus](https://github.com/collectif-pixel/orpheus).
+Dynamic color theme for [Orpheus](https://github.com/Tiakin/orpheus).
 
 Background color automatically adapts to the album artwork using color extraction.
 
